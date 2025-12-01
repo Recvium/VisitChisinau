@@ -1,0 +1,55 @@
+.pics{
+    display: flex;
+    align-items: start;
+    justify-content: space-around;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    padding: 5px;
+}
+#pic1{
+    width: 350px;
+    height: 350px;
+}
+#pic2{
+    width: 350px;
+    height: 350px;
+}
+#pic3{
+    width: 350px;
+    height: 350px;
+}
+#pic4{
+    width: 350px;
+    height: 350px;
+}
+
+
+.pic1_txt{
+    display: block;
+    height: 750px;
+    width: 350px;
+    border: 2px solid rgb(233, 128, 128);
+    padding: 8px;
+}
+
+.pic2_txt{
+    display: block;
+    height: fit-content;
+    width: 350px;
+    border: 2px solid rgb(233, 128, 128);
+    padding: 8px;
+}
+.pic3_txt{
+    display: block;
+    height: 750px;
+    width: 350px;
+    border: 2px solid rgb(233, 128, 128);
+    padding: 8px;
+}
+
+.pic4_txt{
+    display: block;
+    height: fit-content;
+    width: 350px;
+    border: 2px solid rgb(233, 128, 128);
+    padding: 8px;
+}
